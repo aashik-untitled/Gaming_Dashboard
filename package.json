@@ -1,0 +1,21 @@
+{
+  "name": "gaming-dashboard-root",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm --prefix Gaming-Dashborad run dev",
+    "server": "node server.js",
+    "start": "node server.js",
+    "build": "npm --prefix Gaming-Dashborad run build",
+    "preview": "npm --prefix Gaming-Dashborad run preview"
+  },
+  "dependencies": {
+    "@google/genai": "^2.18.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongodb": "^7.6.0"
+  }
+}
